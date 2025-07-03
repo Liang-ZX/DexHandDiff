@@ -124,7 +124,7 @@ base = {
         'horizon': 32,
         'n_diffusion_steps': 20,
 
-        'plan_horizon': 8,  # 64,
+        'plan_horizon': 32,  # 64,
 
         'set_goal': "np.pi * 1. / 2.",
 
