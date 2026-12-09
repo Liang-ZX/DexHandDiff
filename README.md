@@ -7,7 +7,7 @@ This is a part of the official PyTorch implementation of paper:
 >
 > CVPR 2025
 >
-> [Project Page](https://dexdiffuser.github.io/) | [Paper](https://arxiv.org/abs/2411.18562)
+> [Project Page](https://dexdiffuser.github.io/) | [Paper](https://arxiv.org/abs/2411.18562) | [Dataset](https://huggingface.co/datasets/Liang-ZX/DexHandDiff-ManipulateBlock)
 
 Strongly suggest to enter the project page to see our demos.
 
